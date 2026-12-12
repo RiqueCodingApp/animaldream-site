@@ -173,3 +173,10 @@ html[data-theme=sombre] .oeil.trait::before,html[data-theme=sombre] .oeil.trait:
   .bandeau nav .bulle.off{flex-direction:row}
   .contenu h3{white-space:normal}
 }
+
+/* --- 4e passe (12/12) : cartes toutes identiques, menu de largeur fixe, espace sous l'avertissement --- */
+.grille{grid-auto-rows:1fr}
+.bandeau nav .bulle{justify-content:center}
+.bandeau nav .b-appli{width:128px}.bandeau nav .b-boutique{width:172px}.bandeau nav .b-aide{width:84px}.bandeau nav .b-conf{width:150px}
+main{padding-bottom:10px}
+@media (max-width:760px){.bandeau nav .b-appli{width:118px}.bandeau nav .b-boutique{width:150px}.bandeau nav .b-aide{width:74px}}
