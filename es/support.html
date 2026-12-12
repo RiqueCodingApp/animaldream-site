@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayuda y contacto — Animal Dream</title>
+<meta name="description" content="Animal Dream: una mascota virtual para cuidar cada día, minijuegos cortos y fichas para entender a tu compañero de verdad. Primer universo: Bunny Dream, el conejo.">
+<link rel="alternate" hreflang="fr" href="https://animaldream.fr/support.html"><link rel="alternate" hreflang="en" href="https://animaldream.fr/en/support.html"><link rel="alternate" hreflang="es" href="https://animaldream.fr/es/support.html">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function(){try{
+  var p=location.pathname, choix=localStorage.getItem('ad-langue'), cur=p.indexOf('/en/')===0?'en':p.indexOf('/es/')===0?'es':'fr';
+  if(!/(animal|bunny)dream\.(fr|eu)$/.test(location.hostname))return;
+  if(!choix && !/\.fr$/.test(location.hostname)){var n=(navigator.language||'fr').slice(0,2); choix=(n==='en'||n==='es')?n:'fr';}
+  if(choix && choix!==cur){var page=p.replace(/^\/(en|es)\//,'/').replace(/^\//,''); location.replace((choix==='fr'?'/':'/'+choix+'/')+page);}
+}catch(e){}})();
+function choisirLangue(l){try{localStorage.setItem('ad-langue',l);}catch(e){}}
+</script>
+</head>
+<body>
+<header class="bandeau"><div class="in">
+  <img src="../img/icone.png" alt=""><a class="marque" href="../es/index.html">Animal Dream</a>
+  <nav><a href="../es/index.html#appli" class="opt">La app</a><span class="bientot" aria-disabled="true">Tienda<small>Pronto</small></span><a href="../es/support.html">Ayuda</a><a href="../es/confidentialite.html" class="opt">Privacidad</a></nav>
+  <details class="langues"><summary aria-label="Idioma">🇪🇸</summary><div><a href="../support.html" onclick="choisirLangue('fr')">🇫🇷 Français</a><a href="../en/support.html" onclick="choisirLangue('en')">🇬🇧 English</a><a href="../es/support.html" onclick="choisirLangue('es')" aria-current="true">🇪🇸 Español</a></div></details>
+</div></header>
+<main>
+<article class="carte doc"><h1>Ayuda y contacto</h1>
+<p>¿Una pregunta, un error, una idea? Escríbenos a <a href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>. Solemos responder en pocos días.</p>
+<p>Para ayudarte antes, indícanos tu modelo de teléfono, la versión de la app (Perfil, abajo del todo) y lo que ha pasado.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>He cambiado de teléfono, ¿cómo recupero mi partida?</h3><p>Instala la app e inicia sesión con el mismo correo y la misma contraseña: tu progreso se guarda con tu cuenta. Una cuenta de invitado no se puede recuperar en otro teléfono.</p>
+<h3>He olvidado mi contraseña.</h3><p>En la pantalla de inicio de sesión, toca «¿Has olvidado la contraseña?»: recibirás un correo para elegir una nueva.</p>
+<h3>¿Cómo muestro u oculto mi foto en la clasificación?</h3><p>En tu perfil, toca tu foto y luego el interruptor «Mostrar mi foto en la clasificación».</p>
+<h3>Alguien tiene una foto o un apodo ofensivo.</h3><p>En la clasificación, toca al jugador y luego «Denunciar». Tras varias denuncias, la foto se oculta automáticamente y después la revisamos.</p>
+<h3>¿Cómo elimino mi cuenta?</h3><p>Consulta <a href="../es/suppression-compte.html">Eliminar mi cuenta</a>.</p>
+<h3>Mi mascota está enferma, ¿me puede ayudar la app?</h3><p>No: la app da orientaciones generales pero no diagnostica. Contacta con tu veterinario o con un veterinario de urgencias.</p>
+<p><em>Por ahora la app está en francés; el inglés y el español llegarán pronto.</em></p></article>
+</main>
+<footer>
+  <div class="sep"></div>
+  <nav class="liens">
+    <a href="../es/confidentialite.html">Privacidad</a>
+    <a href="../es/suppression-compte.html">Eliminar mi cuenta</a>
+    <a href="../es/mentions-legales.html">Aviso legal</a>
+    <a href="../es/support.html">Ayuda</a>
+  </nav>
+  <a class="mail" href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>
+  <div class="copy">© 2026 Animal Dream · RiqueCoding</div>
+</footer>
+</body>
+</html>

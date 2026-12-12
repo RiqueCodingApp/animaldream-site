@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help and contact — Animal Dream</title>
+<meta name="description" content="Animal Dream: a virtual pet to care for every day, short mini-games and guides to understand your real companion. First world: Bunny Dream, the rabbit.">
+<link rel="alternate" hreflang="fr" href="https://animaldream.fr/support.html"><link rel="alternate" hreflang="en" href="https://animaldream.fr/en/support.html"><link rel="alternate" hreflang="es" href="https://animaldream.fr/es/support.html">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function(){try{
+  var p=location.pathname, choix=localStorage.getItem('ad-langue'), cur=p.indexOf('/en/')===0?'en':p.indexOf('/es/')===0?'es':'fr';
+  if(!/(animal|bunny)dream\.(fr|eu)$/.test(location.hostname))return;
+  if(!choix && !/\.fr$/.test(location.hostname)){var n=(navigator.language||'fr').slice(0,2); choix=(n==='en'||n==='es')?n:'fr';}
+  if(choix && choix!==cur){var page=p.replace(/^\/(en|es)\//,'/').replace(/^\//,''); location.replace((choix==='fr'?'/':'/'+choix+'/')+page);}
+}catch(e){}})();
+function choisirLangue(l){try{localStorage.setItem('ad-langue',l);}catch(e){}}
+</script>
+</head>
+<body>
+<header class="bandeau"><div class="in">
+  <img src="../img/icone.png" alt=""><a class="marque" href="../en/index.html">Animal Dream</a>
+  <nav><a href="../en/index.html#appli" class="opt">The app</a><span class="bientot" aria-disabled="true">Shop<small>Soon</small></span><a href="../en/support.html">Help</a><a href="../en/confidentialite.html" class="opt">Privacy</a></nav>
+  <details class="langues"><summary aria-label="Language">🇬🇧</summary><div><a href="../support.html" onclick="choisirLangue('fr')">🇫🇷 Français</a><a href="../en/support.html" onclick="choisirLangue('en')" aria-current="true">🇬🇧 English</a><a href="../es/support.html" onclick="choisirLangue('es')">🇪🇸 Español</a></div></details>
+</div></header>
+<main>
+<article class="carte doc"><h1>Help and contact</h1>
+<p>A question, a bug, an idea? Write to us at <a href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>. We usually reply within a few days.</p>
+<p>To help us help you faster, tell us your phone model, the app version (Profile, at the bottom) and what happened.</p>
+<h2>Frequently asked questions</h2>
+<h3>I changed phones. How do I get my game back?</h3><p>Install the app and log in with the same email address and password: your progress is saved with your account. A guest account cannot be recovered on another phone.</p>
+<h3>I forgot my password.</h3><p>On the login screen, tap “Forgot password?”: you will receive an email to choose a new one.</p>
+<h3>How do I show or hide my photo on the leaderboard?</h3><p>In your profile, tap your photo, then the “Show my photo on the leaderboard” switch.</p>
+<h3>Someone has an offensive photo or nickname.</h3><p>On the leaderboard, tap the player, then “Report”. After a few reports the photo is hidden automatically, then we check it.</p>
+<h3>How do I delete my account?</h3><p>See <a href="../en/suppression-compte.html">Delete my account</a>.</p>
+<h3>My pet is ill. Can the app help?</h3><p>No: the app gives general guidance but does not diagnose. Contact your vet, or an emergency vet.</p>
+<p><em>The app is currently available in French; English and Spanish are on the way.</em></p></article>
+</main>
+<footer>
+  <div class="sep"></div>
+  <nav class="liens">
+    <a href="../en/confidentialite.html">Privacy</a>
+    <a href="../en/suppression-compte.html">Delete my account</a>
+    <a href="../en/mentions-legales.html">Legal notice</a>
+    <a href="../en/support.html">Help</a>
+  </nav>
+  <a class="mail" href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>
+  <div class="copy">© 2026 Animal Dream · RiqueCoding</div>
+</footer>
+</body>
+</html>

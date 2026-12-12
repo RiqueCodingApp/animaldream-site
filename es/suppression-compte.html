@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminar mi cuenta — Animal Dream</title>
+<meta name="description" content="Animal Dream: una mascota virtual para cuidar cada día, minijuegos cortos y fichas para entender a tu compañero de verdad. Primer universo: Bunny Dream, el conejo.">
+<link rel="alternate" hreflang="fr" href="https://animaldream.fr/suppression-compte.html"><link rel="alternate" hreflang="en" href="https://animaldream.fr/en/suppression-compte.html"><link rel="alternate" hreflang="es" href="https://animaldream.fr/es/suppression-compte.html">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function(){try{
+  var p=location.pathname, choix=localStorage.getItem('ad-langue'), cur=p.indexOf('/en/')===0?'en':p.indexOf('/es/')===0?'es':'fr';
+  if(!/(animal|bunny)dream\.(fr|eu)$/.test(location.hostname))return;
+  if(!choix && !/\.fr$/.test(location.hostname)){var n=(navigator.language||'fr').slice(0,2); choix=(n==='en'||n==='es')?n:'fr';}
+  if(choix && choix!==cur){var page=p.replace(/^\/(en|es)\//,'/').replace(/^\//,''); location.replace((choix==='fr'?'/':'/'+choix+'/')+page);}
+}catch(e){}})();
+function choisirLangue(l){try{localStorage.setItem('ad-langue',l);}catch(e){}}
+</script>
+</head>
+<body>
+<header class="bandeau"><div class="in">
+  <img src="../img/icone.png" alt=""><a class="marque" href="../es/index.html">Animal Dream</a>
+  <nav><a href="../es/index.html#appli" class="opt">La app</a><span class="bientot" aria-disabled="true">Tienda<small>Pronto</small></span><a href="../es/support.html">Ayuda</a><a href="../es/confidentialite.html" class="opt">Privacidad</a></nav>
+  <details class="langues"><summary aria-label="Idioma">🇪🇸</summary><div><a href="../suppression-compte.html" onclick="choisirLangue('fr')">🇫🇷 Français</a><a href="../en/suppression-compte.html" onclick="choisirLangue('en')">🇬🇧 English</a><a href="../es/suppression-compte.html" onclick="choisirLangue('es')" aria-current="true">🇪🇸 Español</a></div></details>
+</div></header>
+<main>
+<article class="carte doc"><h1>Eliminar tu cuenta de Animal Dream</h1>
+<p class="maj">Animal Dream · editor: RiqueCoding</p>
+<h2>Desde la app (lo más rápido)</h2>
+<ol class="etapes"><li>Abre Animal Dream y ve a tu <strong>Perfil</strong>.</li><li>En <strong>Mi cuenta</strong>, toca <strong>Eliminar mi cuenta</strong>.</li>
+<li>Marca la casilla de confirmación y, si tu cuenta usa correo, escribe tu contraseña.</li><li>Toca <strong>Eliminar</strong>. Es inmediato y definitivo.</li></ol>
+<h2>Sin la app</h2>
+<p>Escribe a <a href="mailto:contact@animaldream.fr?subject=Eliminar%20cuenta">contact@animaldream.fr</a> desde el correo de tu cuenta con el asunto «Eliminar cuenta». La eliminamos en un plazo máximo de 30 días y te lo confirmamos por correo. Nunca te pediremos la contraseña.</p>
+<h2>Qué se elimina</h2><ul><li>Tu cuenta de acceso (correo y contraseña).</li><li>Tu partida: perfil, mascota virtual, progreso, cartas, cuaderno de tu mascota.</li>
+<li>Tu puesto en la clasificación (apodo, nivel, avatar, foto) y la reserva de tu apodo.</li><li>Los datos guardados en tu teléfono para esta cuenta.</li></ul>
+<h2>Qué puede conservarse</h2><ul><li>Las denuncias que hiciste sobre otros jugadores: solo contienen un identificador técnico (ni correo ni apodo) y sirven para la moderación. Se borran como máximo a los 12 meses.</li>
+<li>Las copias de seguridad técnicas de nuestro proveedor de alojamiento, que se borran automáticamente según su propio ciclo.</li></ul></article>
+</main>
+<footer>
+  <div class="sep"></div>
+  <nav class="liens">
+    <a href="../es/confidentialite.html">Privacidad</a>
+    <a href="../es/suppression-compte.html">Eliminar mi cuenta</a>
+    <a href="../es/mentions-legales.html">Aviso legal</a>
+    <a href="../es/support.html">Ayuda</a>
+  </nav>
+  <a class="mail" href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>
+  <div class="copy">© 2026 Animal Dream · RiqueCoding</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso legal — Animal Dream</title>
+<meta name="description" content="Animal Dream: una mascota virtual para cuidar cada día, minijuegos cortos y fichas para entender a tu compañero de verdad. Primer universo: Bunny Dream, el conejo.">
+<link rel="alternate" hreflang="fr" href="https://animaldream.fr/mentions-legales.html"><link rel="alternate" hreflang="en" href="https://animaldream.fr/en/mentions-legales.html"><link rel="alternate" hreflang="es" href="https://animaldream.fr/es/mentions-legales.html">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function(){try{
+  var p=location.pathname, choix=localStorage.getItem('ad-langue'), cur=p.indexOf('/en/')===0?'en':p.indexOf('/es/')===0?'es':'fr';
+  if(!/(animal|bunny)dream\.(fr|eu)$/.test(location.hostname))return;
+  if(!choix && !/\.fr$/.test(location.hostname)){var n=(navigator.language||'fr').slice(0,2); choix=(n==='en'||n==='es')?n:'fr';}
+  if(choix && choix!==cur){var page=p.replace(/^\/(en|es)\//,'/').replace(/^\//,''); location.replace((choix==='fr'?'/':'/'+choix+'/')+page);}
+}catch(e){}})();
+function choisirLangue(l){try{localStorage.setItem('ad-langue',l);}catch(e){}}
+</script>
+</head>
+<body>
+<header class="bandeau"><div class="in">
+  <img src="../img/icone.png" alt=""><a class="marque" href="../es/index.html">Animal Dream</a>
+  <nav><a href="../es/index.html#appli" class="opt">La app</a><span class="bientot" aria-disabled="true">Tienda<small>Pronto</small></span><a href="../es/support.html">Ayuda</a><a href="../es/confidentialite.html" class="opt">Privacidad</a></nav>
+  <details class="langues"><summary aria-label="Idioma">🇪🇸</summary><div><a href="../mentions-legales.html" onclick="choisirLangue('fr')">🇫🇷 Français</a><a href="../en/mentions-legales.html" onclick="choisirLangue('en')">🇬🇧 English</a><a href="../es/mentions-legales.html" onclick="choisirLangue('es')" aria-current="true">🇪🇸 Español</a></div></details>
+</div></header>
+<main>
+<article class="carte doc"><h1>Aviso legal</h1>
+<h2>Editor</h2><p>El sitio animaldream.fr y la app Animal Dream están editados por RiqueCoding, a título no profesional.<br>Contacto: <a href="mailto:contact@animaldream.fr">contact@animaldream.fr</a></p>
+<h2>Alojamiento del sitio</h2><p>GitHub, Inc. (GitHub Pages) — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EE. UU. — github.com</p>
+<h2>Propiedad intelectual</h2><p>Los textos, ilustraciones y logotipos de Animal Dream y Bunny Dream están protegidos. Queda prohibida su reproducción sin autorización.</p>
+<h2>Datos personales</h2><p>Este sitio no usa cookies ni mide la audiencia (solo se recuerda en tu navegador el idioma elegido). Para la app, consulta la <a href="../es/confidentialite.html">política de privacidad</a>.</p></article>
+</main>
+<footer>
+  <div class="sep"></div>
+  <nav class="liens">
+    <a href="../es/confidentialite.html">Privacidad</a>
+    <a href="../es/suppression-compte.html">Eliminar mi cuenta</a>
+    <a href="../es/mentions-legales.html">Aviso legal</a>
+    <a href="../es/support.html">Ayuda</a>
+  </nav>
+  <a class="mail" href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>
+  <div class="copy">© 2026 Animal Dream · RiqueCoding</div>
+</footer>
+</body>
+</html>

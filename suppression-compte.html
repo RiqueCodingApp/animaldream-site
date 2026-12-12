@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supprimer mon compte — Animal Dream</title>
+<meta name="description" content="Animal Dream : un animal virtuel à chouchouter chaque jour, des mini-jeux courts et des fiches pour mieux comprendre ton vrai compagnon. Premier univers : Bunny Dream, le lapin.">
+<link rel="alternate" hreflang="fr" href="https://animaldream.fr/suppression-compte.html"><link rel="alternate" hreflang="en" href="https://animaldream.fr/en/suppression-compte.html"><link rel="alternate" hreflang="es" href="https://animaldream.fr/es/suppression-compte.html">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){try{
+  var p=location.pathname, choix=localStorage.getItem('ad-langue'), cur=p.indexOf('/en/')===0?'en':p.indexOf('/es/')===0?'es':'fr';
+  if(!/(animal|bunny)dream\.(fr|eu)$/.test(location.hostname))return;
+  if(!choix && !/\.fr$/.test(location.hostname)){var n=(navigator.language||'fr').slice(0,2); choix=(n==='en'||n==='es')?n:'fr';}
+  if(choix && choix!==cur){var page=p.replace(/^\/(en|es)\//,'/').replace(/^\//,''); location.replace((choix==='fr'?'/':'/'+choix+'/')+page);}
+}catch(e){}})();
+function choisirLangue(l){try{localStorage.setItem('ad-langue',l);}catch(e){}}
+</script>
+</head>
+<body>
+<header class="bandeau"><div class="in">
+  <img src="img/icone.png" alt=""><a class="marque" href="index.html">Animal Dream</a>
+  <nav><a href="index.html#appli" class="opt">L’appli</a><span class="bientot" aria-disabled="true">Boutique<small>Bientôt</small></span><a href="support.html">Aide</a><a href="confidentialite.html" class="opt">Confidentialité</a></nav>
+  <details class="langues"><summary aria-label="Langue">🇫🇷</summary><div><a href="suppression-compte.html" onclick="choisirLangue('fr')" aria-current="true">🇫🇷 Français</a><a href="en/suppression-compte.html" onclick="choisirLangue('en')">🇬🇧 English</a><a href="es/suppression-compte.html" onclick="choisirLangue('es')">🇪🇸 Español</a></div></details>
+</div></header>
+<main>
+<article class="carte doc"><h1>Supprimer ton compte Animal Dream</h1>
+<p class="maj">Animal Dream · éditeur : RiqueCoding</p>
+<h2>Depuis l’appli (le plus rapide)</h2>
+<ol class="etapes"><li>Ouvre Animal Dream et va dans ton <strong>Profil</strong>.</li><li>Dans <strong>Mon compte</strong>, touche <strong>Supprimer mon compte</strong>.</li>
+<li>Coche la case de confirmation et, si tu as un compte avec e-mail, saisis ton mot de passe.</li><li>Touche <strong>Supprimer</strong>. C’est immédiat et définitif.</li></ol>
+<h2>Sans l’appli</h2>
+<p>Écris à <a href="mailto:contact@animaldream.fr?subject=Suppression%20de%20compte">contact@animaldream.fr</a> depuis l’adresse e-mail de ton compte, avec l’objet « Suppression de compte ». On supprime le compte sous 30 jours au plus et on te le confirme par e-mail. On ne te demandera jamais ton mot de passe.</p>
+<h2>Ce qui est supprimé</h2><ul><li>Ton compte de connexion (adresse e-mail et mot de passe).</li><li>Ta sauvegarde : profil, animal virtuel, progression, cartes, carnet de ton vrai animal.</li>
+<li>Ta place au classement (pseudo, niveau, avatar, photo) et la réservation de ton pseudo.</li><li>Les données gardées sur ton téléphone pour ce compte.</li></ul>
+<h2>Ce qui peut être conservé</h2><ul><li>Les signalements que tu as faits contre d’autres joueurs : ils ne contiennent qu’un identifiant technique (ni e-mail ni pseudo) et servent à la modération. Ils sont effacés au plus tard 12 mois après.</li>
+<li>Les copies de sauvegarde techniques de notre hébergeur, effacées automatiquement selon son propre cycle.</li></ul></article>
+</main>
+<footer>
+  <div class="sep"></div>
+  <nav class="liens">
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="suppression-compte.html">Supprimer mon compte</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="support.html">Aide</a>
+  </nav>
+  <a class="mail" href="mailto:contact@animaldream.fr">contact@animaldream.fr</a>
+  <div class="copy">© 2026 Animal Dream · RiqueCoding</div>
+</footer>
+</body>
+</html>
